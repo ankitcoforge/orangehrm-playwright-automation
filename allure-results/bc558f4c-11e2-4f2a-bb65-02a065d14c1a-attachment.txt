@@ -1,0 +1,15 @@
+[2026-02-24T10:43:12.156Z] [INFO] ───── Test Setup: Opening login page ─────
+[2026-02-24T10:43:12.159Z] [INFO] Opening login page
+[2026-02-24T10:43:12.162Z] [INFO] Navigating to: /web/index.php/auth/login
+[2026-02-24T10:43:16.945Z] [INFO] Verifying logout functionality
+[2026-02-24T10:43:16.948Z] [INFO] Performing login for user: Admin
+[2026-02-24T10:43:16.950Z] [STEP] Step 1: Entering username: Admin
+[2026-02-24T10:43:16.951Z] [DEBUG] Filling "input[name="username"]" with value
+[2026-02-24T10:43:18.023Z] [STEP] Step 2: Entering password
+[2026-02-24T10:43:18.024Z] [DEBUG] Filling "input[name="password"]" with value
+[2026-02-24T10:43:18.081Z] [STEP] Step 3: Clicking Login button
+[2026-02-24T10:43:18.085Z] [DEBUG] Clicking: button[type="submit"]
+[2026-02-24T10:43:25.650Z] [INFO] Logging out
+[2026-02-24T10:43:25.654Z] [DEBUG] Opening user dropdown menu
+[2026-02-24T10:43:39.148Z] [INFO] Logout successful – returned to login page
+[2026-02-24T10:43:39.160Z] [INFO] ───── Test Teardown complete ─────

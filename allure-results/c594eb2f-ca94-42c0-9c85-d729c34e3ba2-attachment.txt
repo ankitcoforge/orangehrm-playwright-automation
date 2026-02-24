@@ -1,0 +1,5 @@
+[2026-02-24T10:46:22.771Z] [INFO] ───── Test Setup: Opening login page ─────
+[2026-02-24T10:46:22.774Z] [INFO] Opening login page
+[2026-02-24T10:46:22.775Z] [INFO] Navigating to: /web/index.php/auth/login
+[2026-02-24T10:46:29.374Z] [INFO] Verifying login page elements are visible
+[2026-02-24T10:46:31.485Z] [INFO] ───── Test Teardown complete ─────

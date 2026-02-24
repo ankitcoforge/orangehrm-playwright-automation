@@ -1,0 +1,6 @@
+[2026-02-24T10:42:13.391Z] [INFO] ───── Test Setup: Opening login page ─────
+[2026-02-24T10:42:13.395Z] [INFO] Opening login page
+[2026-02-24T10:42:13.396Z] [INFO] Navigating to: /web/index.php/auth/login
+[2026-02-24T10:42:19.263Z] [INFO] Verifying login page elements are visible
+[2026-02-24T10:42:23.257Z] [ERROR] Test "TC-001: Should display the login page correctly" failed – capturing screenshot
+[2026-02-24T10:42:23.507Z] [INFO] Screenshot saved: C:\Demo2\reports\screenshots\FAIL_TC-001:_Should_display_the_login_page_correctly_2026-02-24T10-42-23-261Z.png

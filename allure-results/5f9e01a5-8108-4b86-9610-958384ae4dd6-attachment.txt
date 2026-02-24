@@ -1,0 +1,15 @@
+[2026-02-24T10:43:39.968Z] [INFO] ───── Test Setup: Opening login page ─────
+[2026-02-24T10:43:39.974Z] [INFO] Opening login page
+[2026-02-24T10:43:39.978Z] [INFO] Navigating to: /web/index.php/auth/login
+[2026-02-24T10:43:45.915Z] [INFO] Parameterized login test
+[2026-02-24T10:43:45.916Z] [INFO] Opening login page
+[2026-02-24T10:43:45.917Z] [INFO] Navigating to: /web/index.php/auth/login
+[2026-02-24T10:43:47.273Z] [INFO] Performing login for user: Admin
+[2026-02-24T10:43:47.274Z] [STEP] Step 1: Entering username: Admin
+[2026-02-24T10:43:47.276Z] [DEBUG] Filling "input[name="username"]" with value
+[2026-02-24T10:43:50.342Z] [STEP] Step 2: Entering password
+[2026-02-24T10:43:50.348Z] [DEBUG] Filling "input[name="password"]" with value
+[2026-02-24T10:43:50.409Z] [STEP] Step 3: Clicking Login button
+[2026-02-24T10:43:50.411Z] [DEBUG] Clicking: button[type="submit"]
+[2026-02-24T10:43:57.679Z] [INFO] Parameterized login succeeded for user: Admin
+[2026-02-24T10:44:08.991Z] [INFO] ───── Test Teardown complete ─────

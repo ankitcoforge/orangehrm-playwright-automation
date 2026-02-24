@@ -1,0 +1,31 @@
+{
+  "name": "orangehrm-playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for OrangeHRM using TypeScript with POM, Allure reporting, and CI/CD integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test --project=chromium",
+    "test:all": "npx playwright test",
+    "test:headed": "npx playwright test --project=chromium --headed",
+    "test:debug": "npx playwright test --project=chromium --debug",
+    "test:login": "npx playwright test src/tests/login/ --project=chromium",
+    "report:html": "npx playwright show-report reports/html-report",
+    "report:allure:generate": "npx allure generate reports/allure-results --clean -o reports/allure-report",
+    "report:allure:open": "npx allure open reports/allure-report",
+    "report:allure": "npm run report:allure:generate && npm run report:allure:open",
+    "clean": "rimraf reports dist test-results",
+    "lint": "npx tsc --noEmit"
+  },
+  "keywords": ["playwright", "automation", "typescript", "orangehrm", "testing", "pom"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.5",
+    "dotenv": "^17.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

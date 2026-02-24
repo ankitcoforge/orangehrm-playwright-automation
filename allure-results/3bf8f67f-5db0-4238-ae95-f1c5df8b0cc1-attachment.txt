@@ -1,0 +1,13 @@
+[2026-02-24T10:46:46.147Z] [INFO] ───── Test Setup: Opening login page ─────
+[2026-02-24T10:46:46.151Z] [INFO] Opening login page
+[2026-02-24T10:46:46.154Z] [INFO] Navigating to: /web/index.php/auth/login
+[2026-02-24T10:46:50.651Z] [INFO] Verifying dashboard elements post-login
+[2026-02-24T10:46:50.654Z] [INFO] Performing login for user: Admin
+[2026-02-24T10:46:50.656Z] [STEP] Step 1: Entering username: Admin
+[2026-02-24T10:46:50.660Z] [DEBUG] Filling "input[name="username"]" with value
+[2026-02-24T10:46:51.646Z] [STEP] Step 2: Entering password
+[2026-02-24T10:46:51.651Z] [DEBUG] Filling "input[name="password"]" with value
+[2026-02-24T10:46:51.695Z] [STEP] Step 3: Clicking Login button
+[2026-02-24T10:46:51.697Z] [DEBUG] Clicking: button[type="submit"]
+[2026-02-24T10:46:57.588Z] [INFO] Logged in as: hola test
+[2026-02-24T10:46:57.598Z] [INFO] ───── Test Teardown complete ─────

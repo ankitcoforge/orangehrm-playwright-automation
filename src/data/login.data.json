@@ -1,0 +1,19 @@
+{
+  "validCredentials": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidCredentials": {
+    "username": "InvalidUser",
+    "password": "wrongpassword"
+  },
+  "emptyCredentials": {
+    "username": "",
+    "password": ""
+  },
+  "dashboardTitle": "Dashboard",
+  "loginPageTitle": "OrangeHRM",
+  "loginHeading": "Login",
+  "invalidCredentialMessage": "Invalid credentials",
+  "requiredFieldMessage": "Required"
+}
